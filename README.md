@@ -1,5 +1,4 @@
-# capstone3
-Capstone Project Module 3: Churn Analysis on E-Commerce Dataset 
+# Churn Analysis on E-Commerce Dataset 
 ### Background
 
 Sebuah perusahaan E-Commerce melakukan analisa terhadap perkembangan bisnis mereka dan menemukan bahwa salah satu tantangan yang dihadapi adalah pelanggan yang melakukan Churn (berhenti melakukan transaksi).
